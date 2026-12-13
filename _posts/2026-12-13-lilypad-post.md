@@ -13,4 +13,7 @@ My final piece, titled "Lilypad" is a rendition of the lilypad I saw a frog sit 
 
 
 
-![Crepe](https://beautifuljekyll.com/assets/img/crepe.jpg){: .mx-auto.d-block :}
+![Crepe](https://cohen-12.github.io/assets/img/lilypad-on.jpg){: .mx-auto.d-block :}
+![Crepe](https://cohen-12.github.io/assets/img/lilypad-off.jpg){: .mx-auto.d-block :}
+![Crepe](https://cohen-12.github.io/assets/img/lilypad-paper.jpg){: .mx-auto.d-block :}
+![Crepe](https://cohen-12.github.io/assets/img/lilypad-alligators.jpg){: .mx-auto.d-block :}
